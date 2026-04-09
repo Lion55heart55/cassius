@@ -1,0 +1,1 @@
+python "$env:USERPROFILE\.openclaw\workspace\cassius_orchestrator\cassius_cli.py" @args

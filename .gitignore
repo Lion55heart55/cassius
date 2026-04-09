@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Logs and data (don't publish personal session data)
+memory/
+*.sqlite
+*.db
+*.db-shm
+*.db-wal
+routing-log.json
+cron-log.json
+task-queue.json
+outputs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+*.bak
+*.bak.*
